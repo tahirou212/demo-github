@@ -1,0 +1,8 @@
+name: Bonjour
+on: [push]
+jobs:
+  accueil:
+    runs-on: windows-latest
+    steps:
+      - name: Saluer
+        run: echo "Bonjour GitHub"
